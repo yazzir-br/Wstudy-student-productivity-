@@ -125,7 +125,6 @@ The Pomodoro Timer helps students:
 3. Open the project folder.
 4. Launch `index.html` in a modern web browser.
 5. Navigate through the available modules:
-
    * Home Dashboard
    * To-Do List
    * Notes
@@ -154,17 +153,3 @@ Future versions of W.Study may include:
 * Study reminders and notifications
 * AI-powered study assistance
 * Data export and backup functionality
-
-## Project Structure
-
-* Home Page
-* To-Do List Page
-* Notes Page
-* Pomodoro Timer Page
-
-Each page is designed to support a different aspect of student productivity while maintaining a consistent user experience.
-
-## Author
-Project Name: W.Study
-Project Category: Student Productivity Hub
-Purpose: To help students manage tasks, notes, and study sessions efficiently through a single web application.
