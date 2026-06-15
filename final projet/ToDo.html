@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="todo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <header>
+        <nav class="navbar">  
+            <div class="logo">
+                <img src="Wstudy.png" alt="Logo">
+            </div>
+
+            <a href="#" class="toggle-button">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ToDo.html">To-Do</a></li>
+                <li><a href="Notes.html">Note</a></li>
+                <li><a href="Timer.html">Timer</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- TODO SECTION -->
+
+<section class="todo-section">
+
+        <h1>ToDo-List</h1>
+   
+    <div class="todo-container">
+
+        <form id="Todo-Form" class="input-box">
+
+            <input
+                id="Todo-input"
+                type="text"
+                placeholder="Write your Task Here">
+
+            <button type="submit">
+                <i class="fa-solid fa-plus"></i>
+                Add
+            </button>
+
+        </form>
+
+        <hr>
+
+        <div class="tasks-list"></div>
+
+    </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 WStudy. All rights reserved.</p>
+        <p>Final project for Javascript</p>
+    </footer>    
+  
+
+    <script src="todo.js"></script>
+    
+</body>
+</html>

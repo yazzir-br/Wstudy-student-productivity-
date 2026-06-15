@@ -1,0 +1,360 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{  
+    background:white;
+}
+
+.container{
+    width:85%;
+    margin:auto;
+}
+
+img{  
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+} 
+
+ul{
+    list-style:none;
+}
+
+.navbar{
+    height:80px;
+    background:#f8faff;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:0 80px;
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.40);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo img{
+    width:200px;  
+}
+.logo img:hover{
+    cursor: pointer;
+}
+
+.nav-links{
+    display:flex;
+    gap:40px;
+}
+
+.nav-links a{
+    color:black;
+    font-weight:600;
+    margin-bottom: 4px;
+    padding: 8px; 
+    border-bottom: 2px solid transparent; 
+    transition: color 0.3s ease, border-color 0.3s ease; 
+}
+
+.nav-links a:hover{
+    color:#536DFE;
+    border-bottom: 2px solid #536DFE; 
+}
+
+.toggle-button {
+    display: none; 
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+}
+
+.toggle-button .bar {
+    display: block; 
+    height: 3px;
+    width: 100%;
+    background-color: #536DFE; 
+    border-radius: 10px;
+    transition: all 0.3s ease; 
+}
+
+/* Pmomodoro Timer Section */
+.timer-section{
+    padding-top:140px;
+    padding-bottom:80px;
+    background:#f5f5f5;
+    min-height:100vh;
+}
+
+.timer-title{
+    text-align:center;
+    font-size:54px;
+    font-weight:700; 
+    color:#536DFE;
+    margin-bottom:30px;
+
+}
+
+/* Tomato */
+
+.tomato-image{
+    display:flex;
+    justify-content:center;
+    margin-bottom:25px;
+}
+.tomato-image img{
+    width:170px;
+    height:auto;
+    margin: 30px;
+}
+
+/* Timer Card */
+
+.timer-card{
+    width:100%;
+    max-width:550px;
+    margin:auto;
+    background:#dfe6ff;
+    border-radius:25px;
+    padding:55px 60px;
+    box-shadow:0px 5px 15px rgba(0,0,0,.15);
+}
+
+/* Tabs */
+
+.timer-tabs{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-bottom:50px;
+}
+.timer-tabs button{
+    background:none;
+    border:none;
+    color:#536DFE;
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.timer-tabs button:hover{
+    cursor: pointer;
+    border-bottom: 2px solid #536DFE ;
+
+}
+.Saacada{
+    text-align:center;
+    font-size:125px;
+    font-weight:700;
+    color:#4D63B8;
+    line-height:1;
+    margin-bottom:45px;
+}
+
+.timer-line{
+    margin-bottom:35px;
+    border-bottom: 3px solid #4D63B8 ;
+}
+.timer-buttons{
+    display:flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.timer-btn{
+    width:88px;
+    height:38px;
+    border:none;
+    border-radius:8px;
+    background:#536DFE;
+    color:white;
+    font-size:14px;
+    font-weight:600; 
+}
+
+.timer-btn:hover{
+    opacity:0.9;
+    box-shadow:0px 5px 10px rgba(0,0,0,.5);
+    cursor:pointer;
+}
+.task-input-area{
+    display:flex;
+    justify-content:center;
+    margin-top:55px;
+}
+.task-input-area input{
+    width:500px;
+    height:45px;
+    border:2px solid #C2CEF7;
+    border-radius:10px;
+    background:white;
+    padding:0 20px;
+    font-size:16px;
+    outline:none;
+}
+.task-input-area input::placeholder{
+    color:#6D82D6;
+}
+/* FOOTER */
+footer{
+    background:#eff1fa;
+    padding:25px 80px;
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.40);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* RESPOSIVE */
+
+@media (max-width: 768px){
+
+
+    .navbar {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        height: 90px; 
+        position: fixed;
+        top: 0px;
+        background: white;
+    }
+
+    .toggle-button {
+        display: flex !important;
+        position: relative;
+        z-index: 1001; 
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+        gap: 25px;
+        padding: 100px 30px 40px 30px; 
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 250px;
+        height: auto; 
+        background-color: #f8faff; 
+        box-shadow: -5px 5px 15px rgba(0,0,0,0.05);
+        z-index: 1000;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.4s ease-out, opacity 0.4s ease-out;
+    }
+
+    .nav-links li {
+        text-align: center;
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: inline-block;
+        font-size: 18px;
+        color: black;
+        font-weight: 600;
+        padding: 5px 0;
+    }
+
+    .navbar.active .nav-links {
+        max-height: 400px; 
+        opacity: 1;
+        transition: max-height 0.4s ease-in, opacity 0.4s ease-in;
+    }
+    .navbar.active .toggle-button .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .navbar.active .toggle-button .bar:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+    .navbar.active .toggle-button .bar:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+        .timer-section{
+        padding-top:120px;
+        padding-bottom:60px;
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    .timer-title{
+        font-size:36px;
+        margin-bottom:20px;
+    }
+    .tomato-image img{
+        width:120px;
+        margin:20px auto;
+    }
+    .timer-card{
+        width:100%;
+        padding:35px 20px;
+    }
+    .timer-tabs{
+        gap:15px;
+        flex-wrap:wrap;
+        margin-bottom:30px;
+    }
+
+    .timer-tabs button{
+        font-size:15px;
+    }
+    .Saacada{
+        font-size:70px;
+        margin-bottom:30px;
+    }
+
+    .timer-line{
+        margin-bottom:25px;
+    }
+    .timer-buttons{
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    .timer-btn{
+        width:100px;
+        height:42px;
+    }
+    .task-input-area{
+        margin-top:35px;
+    }
+
+    .task-input-area input{
+        width:100%;
+        max-width:100%;
+        font-size:15px;
+    }
+
+    /* FOOTER */
+    footer{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+        padding:30px 20px;
+    }
+}
+
+
+
+
+
+@media (max-width: 768px){
+
+    /* TIMER SECTION */
+
+
+
+}

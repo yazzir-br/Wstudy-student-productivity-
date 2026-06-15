@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wstudy</title>
+    <link href="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.snow.css" rel="stylesheet" />
+    <link rel="stylesheet" href="notes.css">
+</head>
+<body>
+
+    <!-- Navbar -->  
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="Wstudy.png" alt="Logo">
+            </div>
+
+            <a href="#" class="toggle-button">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </a>
+
+            <ul class="nav-links"> 
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ToDo.html">To-Do</a></li>
+                <li><a href="Notes.html">Note</a></li>
+                <li><a href="Timer.html">Timer</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- NOTE SECTION --> 
+
+    <section class="note-section">
+        <h1 class="page-title">Take Your Note</h1>
+
+        <div class="notes-layout">
+            <div class="editor-section">
+                <input type="text" id="note-title" class="note-title-input" placeholder="Title">
+                
+                <div id="editor-container"></div>
+                
+                <div class="action-bar">
+                    <span id="status" class="status-msg"></span>
+                    <button id="save-btn" class="btn-save">Save</button>
+                </div>
+            </div>
+
+            <div class="saved-section">
+                <h3>Saved Notes</h3>
+                <div class="notes-list" id="notes-list"></div>
+            </div>
+
+            <div id="grammar-results"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 WStudy. All rights reserved.</p>
+        <p>Final project for Javascript</p>
+    </footer>  
+
+    <script src="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.js"></script>
+    
+    <script src="notes.js"></script>
+
+</body>
+</html>
+
